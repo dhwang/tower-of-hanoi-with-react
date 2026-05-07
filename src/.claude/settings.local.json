@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/darren.hwang/github/tower-of-hanoi-with-react/**)",
+      "Bash(pnpm build *)"
+    ]
+  }
+}
